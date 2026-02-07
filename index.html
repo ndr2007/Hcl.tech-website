@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HCLTech Clone</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family:"Segoe UI", Arial, sans-serif; }
+body { background:#fff; color:#1a1a1a; }
+
+header {
+    background:#fff;
+    padding:15px 6%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid #e0e0e0;
+}
+header img { height:48px; }
+nav { display:flex; gap:24px; }
+nav a {
+    text-decoration:none;
+    color:#1a1a1a;
+    font-weight:600;
+    font-size:15px;
+    padding:4px 0;
+    transition:0.3s;
+    position:relative;
+}
+nav a:hover {
+    color:#0F5FDC;
+}
+nav a::after {
+    content:"";
+    position:absolute;
+    bottom:-4px;
+    left:0;
+    width:0;
+    height:2px;
+    background:#0F5FDC;
+    transition:0.3s;
+}
+nav a:hover::after {
+    width:100%;
+}
+nav button {
+    background:#0F5FDC;
+    color:#fff;
+    border:none;
+    padding:8px 20px;
+    border-radius:4px;
+    font-weight:700;
+    cursor:pointer;
+    transition:0.3s;
+}
+nav button:hover {
+    background:#0c51b3;
+}
+
+.hero {
+    position:relative;
+    height:85vh;
+    display:flex;
+    align-items:center;
+    padding-left:6%;
+    background:url("https://hcltech.imgix.net/sites/default/files/inline-images/Blank_logo-added-separately.JPG") center/cover no-repeat;
+}
+.hero::before {
+    content:"";
+    position:absolute;
+    top:0; left:0;
+    width:100%; height:100%;
+    background:rgba(0,0,0,0.45);
+}
+.hero-content {
+    position:relative;
+    color:#fff;
+    max-width:600px;
+}
+.hero-content span {
+    font-size:14px;
+    font-weight:600;
+    text-transform:uppercase;
+    opacity:0.85;
+}
+.hero-content h1 {
+    font-size:52px;
+    margin:12px 0;
+    line-height:1.2;
+}
+.hero-content p {
+    font-size:17px;
+    margin-bottom:24px;
+}
+.hero-content button {
+    background:#fff;
+    color:#0F5FDC;
+    border:none;
+    padding:14px 30px;
+    font-size:15px;
+    font-weight:700;
+    cursor:pointer;
+    border-radius:4px;
+    transition:0.3s;
+}
+.hero-content button:hover {
+    background:#e6e6e6;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <img src="https://www.hcltech.com/themes/custom/hcltech/images/hcl-logo.svg" alt="HCLTech Logo">
+    <nav>
+        <a href="#">What We Are</a>
+        <a href="#">Industries</a>
+        <a href="#">Ecosystem</a>
+        <a href="#">Resources</a>
+        <a href="#">Careers</a>
+        <button onclick="location.href='page2.html'">Contact Us</button>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <span>HCLTECH at the</span>
+        <h1>India AI Impact Summit 2026</h1>
+        <p>New Delhi | Bharat Mandapam | February 16–20 | Hall 4, Booth 4.5</p>
+        <button>Read More</button>
+    </div>
+</section>
+
+</body>
+</html>
